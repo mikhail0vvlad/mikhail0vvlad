@@ -1,20 +1,20 @@
 {
  "user": "mikhail0vvlad",
- "generated_at": "2026-12-27T13:31:37Z",
+ "generated_at": "2026-12-28T16:53:29Z",
  "range": {
   "from": "2025-12-28",
-  "to": "2026-12-27"
+  "to": "2026-12-28"
  },
  "stats": {
-  "total": 443,
-  "current_streak": 12,
+  "total": 444,
+  "current_streak": 13,
   "longest_streak": 96,
   "best_day": {
    "date": "2026-09-01",
    "count": 80
   },
-  "active_days": 219,
-  "days_tracked": 365,
+  "active_days": 220,
+  "days_tracked": 366,
   "months": {
    "2025-12": 0,
    "2026-01": 0,
@@ -28,7 +28,7 @@
    "2026-09": 127,
    "2026-10": 32,
    "2026-11": 46,
-   "2026-12": 32
+   "2026-12": 33
   }
  },
  "days": [
@@ -1854,6 +1854,11 @@
   },
   {
    "date": "2026-12-27",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-28",
    "count": 0,
    "level": 0
   }
